@@ -23,7 +23,7 @@
 | `ajax<T>` | `src/utils/request/index.ts` 导出的统一请求方法 | 返回 `Promise<IResponseSuccessData<T>>`；拦截器不按 `code` 抛错 |
 | `IResponseSuccessData<T>` | 统一响应信封 `{ code, msg, result }` | `code !== 0` 由调用方自己判断（扫码页这样做），拦截器不代劳 |
 | `status` | DTO 中的联合类型 `waiting / scanned / confirmed / cancelled / expired` | 五个字面量，不要新增前端自造状态；`code` 字段只在状态响应里且可选 |
-| `beaver-oauth-header-v1` | 版权头版本标记，脚本用它判断是否跳过 | 不要手删或改版本字符串；`SPDX-License-Identifier: MIT` 与 `LICENSE` 不可删改 |
+| `SPDX-License-Identifier: MIT` | 版权头识别串，脚本用它判断是否跳过 | 不要手删；该行与 `LICENSE` 不可删改 |
 | `auto-imports.d.ts` | `types/auto/` 下由 unplugin-auto-import 生成的全局声明 | `生成` 文件，不手改；里面有 pinia 声明不代表本仓装了 Pinia |
 | `createWebHistory` | 路由器使用的 history 模式 | 配合 `base: "./"`，深层路由刷新需要服务端 SPA 回退；不要擅自改成 hash |
 | `appSecret` | 第三方应用密钥，仅用于服务端 code 换 token | 本仓前端**不得出现**；旧 `OAUTH_README.md` 的换 token 示例不是本仓实现 |
