@@ -15,8 +15,6 @@
  * Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
  * Do not remove, alter, or replace this copyright and license header.
  * Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
- *
- * beaver-oauth-header-v1
  */
 
 import config from "@/config/env"
@@ -31,7 +29,7 @@ import type {
 export function getQrCodeSceneApi(sceneId: string) {
   return ajax<IGetQrCodeSceneRes>({
     method: "GET",
-    url: `${config.baseAPI}/api/open/oauth_public/v1/qrcode_scene`,
+    url: `${config.baseAPI}/beaver-open/api/open/oauth_public/v1/qrcode_scene`,
     params: { sceneId } as IGetQrCodeSceneReq
   })
 }
@@ -39,7 +37,7 @@ export function getQrCodeSceneApi(sceneId: string) {
 export function checkQrCodeStatusApi(params: ICheckQrCodeStatusReq) {
   return ajax<ICheckQrCodeStatusRes>({
     method: "GET",
-    url: `${config.baseAPI}/api/open/oauth_public/v1/qrcode_status`,
+    url: `${config.baseAPI}/beaver-open/api/open/oauth_public/v1/qrcode_status`,
     params
   })
 }

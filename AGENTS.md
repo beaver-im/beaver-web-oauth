@@ -13,7 +13,7 @@
 4. **公开页端边界**：本仓是浏览器可直接访问的公开授权页。只调用 `/api/open/oauth_public/v1/` 下的两个 GET；前端不得出现 `appSecret`、内部 S2S 票据、code 换 token 逻辑。扫码的「确认」动作在海狸 IM App 内完成，浏览器页只展示引导，不代做确认。
 5. **网络三层不越界**：HTTP 实例只在 `src/utils/request/index.ts`；请求函数只在 `src/api/oauth.ts`；请求/响应 DTO 只在 `src/types/api/oauth.ts`。页面不得直接 `fetch`/`axios.create`/硬编码域名，也不得绕过 `config.baseAPI` 自行拼 URL。
 6. **页面与路由极简**：`src/App.vue` 只有 `<router-view />`；`src/main.ts` 只 `app.use(router)`（**没有** `createPinia`，尽管自动导入声明了 pinia）；路由为 `/scan`、`/auth`、`/` → `/auth`，`createWebHistory`，无守卫。不要引入 store、layouts、第二个入口。
-7. **版权头不可删改**：`src/` 下 `.ts/.vue/.js/.mjs/.cjs` 文件头为 `beaver-oauth-header-v1`，含 `SPDX-License-Identifier: MIT` 与中英声明。新增/更新用 `npm run add-copyright-header`，不要手删头、不要改 `LICENSE`；依据见 `LEGAL.md`。
+7. **版权头不可删改**：`src/` 下 `.ts/.vue/.js/.mjs/.cjs` 文件头为 MIT 版权声明，含 `SPDX-License-Identifier: MIT` 与中英声明。新增/更新用 `npm run add-copyright-header`，不要手删头、不要改 `LICENSE`；依据见 `LEGAL.md`。
 8. **会写文件的命令要谨慎**：`npm run lint` 实为 `eslint . --fix`，`npm run add-copyright-header` 会重写 `src/` 文件头，两者都修改工作树；跑之前确认 diff。仓内**没有** `test` 脚本，也没有 `build_dev` 脚本，不要编造。
 9. **生成物与滞后文档**：`types/auto/auto-imports.d.ts` 由 unplugin-auto-import 生成，不手改；仓根 `OAUTH_README.md`（旧端口 5173、`/oauth/authorize`、`@beaver/js-sdk`）、`README.md` 的 env 文件名段落、`CONTRIBUTING.md`/`SECURITY.md` 均为滞后资料，冲突一律以源码为准。
 10. **登记制与验证边界**：`docs/` 新增/删除/改名手册文档必须同步 `docs/knowledge-checks.json` 与 `docs/README.md` 目录，并跑 `node scripts/check-knowledge.mjs`；该脚本只读校验链接/登记/章序，**不编译、不测试、不联网**。通过不等于业务正确；无单元测试，不宣称覆盖率。

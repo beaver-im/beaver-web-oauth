@@ -15,24 +15,15 @@
  * Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
  * Do not remove, alter, or replace this copyright and license header.
  * Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
- *
- * beaver-oauth-header-v1
  */
 
 /**
- * 环境配置（缺失即报错，不做兜底）
+ * 环境配置
+ * baseAPI 仅网关 origin（不含 /beaver-open 等路径段），完整路径写在 api 层。
  */
-
-function requireEnv(value: string | undefined, key: string): string {
-  if (!value || !value.trim()) {
-    throw new Error(`请配置 ${key}`)
-  }
-  return value.trim()
-}
-
 export const config = {
   env: import.meta.env.VITE_APP_ENV,
-  baseAPI: requireEnv(import.meta.env.VITE_API_BASE, 'VITE_API_BASE'),
+  baseAPI: import.meta.env.VITE_API_BASE,
 }
 
 console.info('🚀 当前环境:', config.env)
