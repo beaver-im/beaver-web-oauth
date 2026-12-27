@@ -1,7 +1,7 @@
 # Beaver OAuth
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.0.4-blue.svg)](VERSION)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-3.1.4-blue.svg)](VERSION)
 [![Vue](https://img.shields.io/badge/Vue-3.x-brightgreen.svg)](https://vuejs.org/)
 [![Element Plus](https://img.shields.io/badge/Element%20Plus-2.x-blue.svg)](https://element-plus.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](https://www.typescriptlang.org/)
@@ -11,7 +11,7 @@ Optional OAuth login portal for Beaver IM built with Vue 3, Element Plus, and Ty
 
 Architecture Note: `beaver-server` and the core clients (`beaver-flutter` / `beaver-desktop`) already form a complete IM core closed loop on their own. This repository is an optional frontend portal for the open-platform extension; core IM runs independently and normally without it.
 
-**Current Version: [3.0.4](VERSION)** (see [`VERSION`](VERSION) at repository root, synced with `package.json`)
+**Current Version: [3.1.0](VERSION)** (see [`VERSION`](VERSION) at repository root, synced with `package.json`)
 
 [中文](README.md) | [English](README_EN.md)
 
@@ -114,7 +114,7 @@ If this project helps you, feel free to leave a Star.
 
 ## License & Legal Disclaimer
 
-This project is licensed under the [MIT License](LICENSE) — see [LICENSE](LICENSE).
+This project is licensed under the [Apache-2.0 License](LICENSE) — see [LICENSE](LICENSE).
 
 Summary:
 

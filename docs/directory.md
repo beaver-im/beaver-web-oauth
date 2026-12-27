@@ -39,7 +39,7 @@
 | `OAUTH_README.md` | `遗留` | 对外接口说明 | OAuth 流程背景可读；但端口 `5173`、路由 `/oauth/authorize`、SDK `@beaver/js-sdk`、地址 `localhost:8888` 均为旧信息，真实路径以 `src/api/oauth.ts` 为准 |
 | `CONTRIBUTING.md` / `SECURITY.md` | `遗留` | 模板残留 | 内容来自 Beaver Manager（提到 Pinia、RBAC、dashboard），不是本仓规范 |
 | `LEGAL.md` | `手写` | 合规 | 署名、禁止删改 `LICENSE` 与版权头的要求，见[2.3](02-layout/03-命名与版权.md) |
-| `LICENSE` | `手写` | 许可 | MIT，根目录唯一许可事实源 |
+| `LICENSE` | `手写` | 许可 | Apache-2.0，根目录唯一许可事实源 |
 | `index.html` | `配置` | 入口 HTML | `lang="zh-CN"`、标题「登录授权页面」、`#app` 挂载点、`/src/main.ts` |
 | `.env.dev` / `.env.test` / `.env.prod` | `配置` | 环境 | 定义 `VITE_API_ENV` 与 `VITE_API_BASE`，三环境唯一地址来源，见[第 3 章](03-config/) |
 | `.editorconfig` | `配置` | 编辑器 | UTF-8、2 空格、LF；`*.md` 不强制末尾换行 |
